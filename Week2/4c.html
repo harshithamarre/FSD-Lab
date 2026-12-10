@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Product Catalog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            color: #800031;
+        }
+
+        h2 {
+            color: #800031;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th,
+        td {
+            border: 1px solid #999;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #800031;
+            color: white;
+        }
+
+        table img {
+            width: 100px;
+            height: 100px;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        .product {
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+        .product img {
+            width: 200px;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        dl {
+            background-color: #f2e6eb;
+            padding: 15px;
+        }
+
+        dt {
+            font-weight: bold;
+            color: #800031;
+        }
+
+        dd {
+            margin-bottom: 10px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 2px solid #800031;
+        }
+
+        .top {
+            text-align: right;
+            margin-top: 15px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a id="top"></a>
+
+    <h1>Online Product Catalog</h1>
+
+    <p style="text-align:center;">
+        Welcome to our online store!
+        Explore our products and their specifications.
+    </p>
+
+    <h2>Available Products</h2>
+
+    <table>
+
+        <tr>
+            <th>Image</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Buy Link</th>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="laptop.jpeg" alt="Laptop">
+            </td>
+            <td>HP Laptop</td>
+            <td>Rs. 85,000</td>
+            <td><a href="#product1">Buy</a></td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="phone.jpeg" alt="Smartphone">
+            </td>
+            <td>Samsung Smartphone</td>
+            <td>Rs. 55,000</td>
+            <td><a href="#product2">Buy</a></td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="headphones.jpeg" alt="Headphones">
+            </td>
+            <td>Wireless Headphones</td>
+            <td>Rs. 2,700</td>
+            <td><a href="#product3">Buy</a></td>
+        </tr>
+
+    </table>
+
+    <section class="product" id="product1">
+
+        <h2>1. HP Laptop</h2>
+
+        <img src="laptop.jpeg" alt="HP Laptop">
+
+        <p>
+            HP Laptop is suitable for students, professionals
+            and everyday computing tasks. It provides good
+            performance for browsing, programming and office work.
+        </p>
+
+        <h3>Specifications</h3>
+
+        <dl>
+            <dt>Brand:</dt>
+            <dd>HP</dd>
+
+            <dt>Processor:</dt>
+            <dd>Intel Core i5</dd>
+
+            <dt>RAM:</dt>
+            <dd>8 GB</dd>
+
+            <dt>Storage:</dt>
+            <dd>512 GB SSD</dd>
+
+            <dt>Price:</dt>
+            <dd>Rs. 85,000</dd>
+        </dl>
+
+        <p><b>Availability:</b> In Stock</p>
+
+        <div class="top">
+            <a href="#top">Back to Top</a>
+        </div>
+
+    </section>
+
+    <section class="product" id="product2">
+
+        <h2>2. Samsung Smartphone</h2>
+
+        <img src="phone.jpeg" alt="Samsung Smartphone">
+
+        <p>
+            Samsung Smartphone offers a user-friendly interface,
+            a high-quality display and useful features for
+            communication, entertainment and photography.
+        </p>
+
+        <h3>Specifications</h3>
+
+        <dl>
+            <dt>Brand:</dt>
+            <dd>Samsung</dd>
+
+            <dt>Display:</dt>
+            <dd>6.5-inch Display</dd>
+
+            <dt>RAM:</dt>
+            <dd>6 GB</dd>
+
+            <dt>Storage:</dt>
+            <dd>128 GB</dd>
+
+            <dt>Price:</dt>
+            <dd>Rs. 55,000</dd>
+        </dl>
+
+        <p><b>Availability:</b> In Stock</p>
+
+        <div class="top">
+            <a href="#top">Back to Top</a>
+        </div>
+
+    </section>
+
+    <section class="product" id="product3">
+
+        <h2>3. Wireless Headphones</h2>
+
+        <img src="headphones.jpeg" alt="Wireless Headphones">
+
+        <p>
+            Wireless Headphones provide convenient audio
+            listening without cables. They are useful for
+            music, online classes and video calls.
+        </p>
+
+        <h3>Specifications</h3>
+
+        <dl>
+            <dt>Brand:</dt>
+            <dd>Generic</dd>
+
+            <dt>Connectivity:</dt>
+            <dd>Bluetooth</dd>
+
+            <dt>Battery Life:</dt>
+            <dd>Up to 20 Hours</dd>
+
+            <dt>Type:</dt>
+            <dd>Wireless Over-Ear</dd>
+
+            <dt>Price:</dt>
+            <dd>Rs. 2,700</dd>
+        </dl>
+
+        <p><b>Availability:</b> In Stock</p>
+
+        <div class="top">
+            <a href="#top">Back to Top</a>
+        </div>
+
+    </section>
+
+    <section class="product">
+
+        <h2>Our Store Location</h2>
+
+        <p>
+            Visit our store to explore and purchase
+            your favourite products.
+        </p>
+
+        <iframe src="https://www.google.com/maps?q=New%20Delhi%20India&output=embed"
+            title="Google Map showing store location" loading="lazy" allowfullscreen>
+        </iframe>
+
+        <div class="top">
+            <a href="#top">Back to Top</a>
+        </div>
+
+    </section>
+
+    <footer>
+
+        <h3>Online Product Catalog</h3>
+
+        <p>Email: support@mystore.com</p>
+
+        <p>
+            &copy; 2026 My Online Store.
+            All Rights Reserved.
+        </p>
+
+        <a href="#top" style="color:white;">
+            Back to Top
+        </a>
+
+    </footer>
+
+</body>
+
+</html>
