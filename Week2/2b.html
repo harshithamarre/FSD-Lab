@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Timetable</title>
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        th,
+        td {
+            border: 2px solid black;
+            padding: 15px;
+        }
+
+        caption {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .break {
+            background-color: rgb(219, 122, 148);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="color:brown; text-align: center; font-size: 40px;">Timetable</h1>
+
+    <table border="1" cellspacing="4" cellpadding="12">
+
+        <tr>
+            <th style="color:brown">Day</th>
+            <th style="color: brown">9:00 - 9:45</th>
+            <th style="color: brown">9:45 - 10:30</th>
+            <th style="color: brown">10:30 - 10:45</th>
+            <th style="color: brown">10:45 - 11:30</th>
+            <th style="color: brown">11:30 - 12:15</th>
+            <th style="color: brown">12:15 - 1:00</th>
+            <th style="color: brown">1:00 - 2:00</th>
+            <th style="color: brown">2:00 - 2:45</th>
+            <th style="color: brown">2:45 - 3:30</th>
+            <th style="color: brown">3:30 - 3:45</th>
+            <th style="color: brown">3:45 - 4:30</th>
+        </tr>
+
+        <tr>
+            <th style="color: brown">Monday</th>
+            <td>Java</td>
+            <td>DBMS</td>
+            <td rowspan="5" class="break">Break</td>
+            <td>Python</td>
+            <td>AI</td>
+            <td>ML</td>
+            <td rowspan="5" class="break">Break</td>
+            <td>Java</td>
+            <td>DBMS</td>
+            <td rowspan="5" class="break">Break</td>
+            <td>FSD</td>
+        </tr>
+
+        <tr>
+            <th style="color: brown">Tuesday</th>
+            <td>DBMS</td>
+            <td>Java</td>
+            <td>AI</td>
+            <td>Python</td>
+            <td>ML</td>
+            <td colspan="2">FSD Lab</td>
+            <td>Counselling</td>
+        </tr>
+
+        <tr>
+            <th style="color: brown">Wednesday</th>
+            <td>ML</td>
+            <td>Python</td>
+            <td>Java</td>
+            <td>DBMS</td>
+            <td>AI</td>
+            <td>Python</td>
+            <td>ML</td>
+            <td>FSD</td>
+        </tr>
+
+        <tr>
+            <th style="color: brown">Thursday</th>
+            <td>FSD</td>
+            <td>ML</td>
+            <td>DBMS</td>
+            <td>Java</td>
+            <td>Python</td>
+            <td colspan="2">Java Lab</td>
+            <td>Counselling</td>
+        </tr>
+
+        <tr>
+            <th style="color: brown">Friday</th>
+            <td>Python</td>
+            <td>AI</td>
+            <td>ML</td>
+            <td>DBMS</td>
+            <td>Java</td>
+            <td>AI</td>
+            <td>Python</td>
+            <td>Sports</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
