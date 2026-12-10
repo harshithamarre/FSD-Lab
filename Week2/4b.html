@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>User Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #800031;
+        }
+
+        form {
+            width: 60%;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        fieldset {
+            border: 2px solid #800031;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        legend {
+            color: #800031;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        label {
+            display: inline-block;
+            margin: 8px 0;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 8px;
+            margin: 5px 0;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+
+        .text-input {
+            width: 95%;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .submit {
+            background-color: #800031;
+            color: white;
+        }
+
+        .reset {
+            background-color: #555;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>User Registration Form</h1>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" class="text-input" placeholder="Enter your full name" required
+                aria-required="true">
+            <br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" class="text-input" placeholder="example@gmail.com" required
+                aria-required="true">
+            <br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required aria-required="true">
+            <br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+        </fieldset>
+
+        <!-- Account Information -->
+        <fieldset>
+            <legend>Account Information</legend>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" class="text-input" placeholder="Enter password"
+                minlength="6" required aria-required="true">
+            <br>
+
+            <label for="confirm">Confirm Password:</label><br>
+            <input type="password" id="confirm" name="confirm" class="text-input" placeholder="Re-enter password"
+                minlength="6" required aria-required="true">
+        </fieldset>
+
+        <!-- Skills Information -->
+        <fieldset>
+            <legend>Skills</legend>
+
+            <p>Select your skills:</p>
+
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label><br>
+
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label><br>
+
+            <input type="checkbox" id="javascript" name="skills" value="JavaScript">
+            <label for="javascript">JavaScript</label><br>
+
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python">Python</label><br>
+        </fieldset>
+
+        <!-- Additional Information -->
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label for="country">Select Country:</label><br>
+
+            <select id="country" name="country" required aria-required="true">
+
+                <option value="">-- Select Country --</option>
+                <option value="India">India</option>
+                <option value="USA">United States</option>
+                <option value="UK">United Kingdom</option>
+                <option value="Canada">Canada</option>
+                <option value="Australia">Australia</option>
+                <option value="Netherlands">Netherlands</option>
+
+            </select>
+            <br><br>
+
+            <label for="photo">Upload Profile Photo:</label><br>
+
+            <input type="file" id="photo" name="photo" accept="image/*" aria-required="true">
+            <br><br>
+
+            <label for="address">Address:</label><br>
+
+            <textarea id="address" name="address" rows="4" cols="50" placeholder="Enter your address"></textarea>
+        </fieldset>
+
+        <!-- Form Buttons -->
+        <div style="text-align:center;">
+
+            <button type="submit" class="submit">
+                Register
+            </button>
+
+            <button type="reset" class="reset">
+                Reset
+            </button>
+
+        </div>
+
+    </form>
+
+</body>
+
+</html>
