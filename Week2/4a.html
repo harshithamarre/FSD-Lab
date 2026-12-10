@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore The World - Travel Blog</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #FFF7ED;
+            color: #431407;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #7C2D12, #EA580C);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #FFEDD5;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #9A3412;
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 25px;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #FBBF24;
+        }
+
+        /* Main layout */
+        main {
+            display: grid;
+            grid-template-columns: 65% 35%;
+            gap: 25px;
+            max-width: 1500px;
+            width: 100%;
+            margin: 40px auto;
+            padding: 0 20px;
+            align-items: stretch;
+        }
+
+        /* Article */
+        article {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        article h2 {
+            color: #9A3412;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        article h3 {
+            color: #EA580C;
+            margin: 25px 0 12px;
+            font-size: 23px;
+        }
+
+        article p {
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        article img {
+            width: 100%;
+            height: 330px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin: 10px 0 20px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 10px;
+        }
+
+        /* Aside - Related Posts */
+        aside {
+            background-color: #FFEDD5;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        aside h2 {
+            color: #7C2D12;
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .aside-description {
+            color: #78350F;
+            font-size: 14px;
+            margin-bottom: 22px;
+            line-height: 1.6;
+        }
+
+        aside ul {
+            list-style: none;
+        }
+
+        aside li {
+            background-color: white;
+            margin-bottom: 18px;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 5px solid #EA580C;
+            transition: transform 0.3s;
+        }
+
+        aside li:hover {
+            transform: translateY(-4px);
+        }
+
+        aside li a {
+            color: #9A3412;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        aside li a:hover {
+            color: #D97706;
+        }
+
+        aside li p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-top: 10px;
+            color: #78350F;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #7C2D12;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 10px;
+            font-size: 15px;
+        }
+
+        footer a {
+            color: #FBBF24;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+
+        @media (max-width: 850px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header id="home">
+        <h1>Explore The World</h1>
+        <p>Discover beautiful places and create unforgettable memories</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <a href="#home" title="Go to Home">Home</a>
+        <a href="#article" title="Read Travel Blog">Travel Blog</a>
+        <a href="#related" title="Explore Related Posts">Related Posts</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Article Section -->
+        <article id="article">
+
+            <h2>Discover the Beauty of Kerala</h2>
+
+            <p>
+                Kerala is one of the most beautiful tourist destinations
+                in India. It is famous for its green landscapes, peaceful
+                backwaters, beautiful beaches and hill stations.
+                It is also known as God's Own Country.
+            </p>
+
+            <img src="image6.jpeg" alt="Beautiful Kerala backwaters with green coconut trees" title="Beautiful Kerala">
+
+            <h3>Experience the Beauty of Nature</h3>
+
+            <p>
+                Visitors can enjoy houseboat rides, explore tea gardens,
+                visit waterfalls and experience the rich culture of Kerala.
+                The peaceful atmosphere and natural beauty make it a
+                perfect destination for travellers.
+            </p>
+
+            <h3>Explore Kerala - Travel Video</h3>
+
+            <video controls title="Travel video">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+
+                Your browser does not support the video element.
+            </video>
+
+        </article>
+
+        <!-- Aside Section -->
+        <aside id="related">
+
+            <h2>Related Post</h2>
+
+            <p class="aside-description">
+                Discover more beautiful destinations and plan
+                your next unforgettable journey.
+            </p>
+
+            <ul>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Munnar" target="_blank">
+                        01. Beautiful Munnar
+                    </a>
+                    <p>
+                        Explore the green tea plantations,
+                        mountains and cool climate of Munnar.
+                    </p>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Alappuzha" target="_blank">
+                        02. Explore Alleppey
+                    </a>
+                    <p>
+                        Enjoy peaceful backwater journeys
+                        and beautiful houseboat experiences.
+                    </p>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Kovalam" target="_blank">
+                        03. Kovalam Beaches
+                    </a>
+                    <p>
+                        Visit beautiful beaches and enjoy
+                        the relaxing coastal atmosphere.
+                    </p>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Wayanad_district" target="_blank">
+                        04. Visit Wayanad
+                    </a>
+                    <p>
+                        Discover waterfalls, forests,
+                        wildlife and scenic hill stations.
+                    </p>
+                </li>
+
+            </ul>
+
+        </aside>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 Explore The World. All Rights Reserved.</p>
+
+        <p>
+            Contact:
+            <a href="mailto:travelblog@example.com">
+                travelblog@example.com
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.incredibleindia.gov.in/" target="_blank" rel="noopener noreferrer">
+                Visit Incredible India
+            </a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
