@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors & Basic Styling</title>
+
+    <style>
+
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+
+        #special {
+            color: red;
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        .highlight {
+            color: green;
+            font-weight: bold;
+        }
+
+        a[href*="http"] {
+            color: purple;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: orange;
+            text-decoration: underline;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: red;
+            font-weight: bold;
+        }
+
+        li:nth-child(even) {
+            background-color: lightblue;
+            padding: 5px;
+        }
+
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 style="text-align:center">CSS Selectors</h1>
+
+    <h2>Introduction</h2>
+
+    <p>
+        CSS selectors are used to select HTML elements
+        and apply styles to them.
+    </p>
+
+    <p id="special">
+        This paragraph is styled using an ID selector.
+    </p>
+
+    <h2>Different CSS Selectors</h2>
+
+    <p class="highlight">
+        This paragraph uses a class selector.
+    </p>
+
+    <p>
+        Visit the following website:
+        <a href="https://www.google.com">Google</a>
+    </p>
+
+    <h2>Programming Languages</h2>
+
+    <ul>
+        <li class="highlight">HTML</li>
+        <li>CSS</li>
+        <li class="highlight">JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C++</li>
+    </ul>
+
+    <h2>Conclusion</h2>
+
+    <p>
+        CSS makes webpages attractive and improves
+        their appearance using different selectors.
+    </p>
+
+</body>
+</html>
