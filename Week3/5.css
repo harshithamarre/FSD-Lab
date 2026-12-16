@@ -1,0 +1,58 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+/* Heading */
+h1 {
+    color: darkblue;
+}
+
+/* 1. Button Transition */
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+
+    /* Transition Effect */
+    transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+.btn:hover {
+    background-color: orange;
+    color: black;
+}
+
+/* 2. Animation Box */
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    border: 3px solid green;
+    margin: 40px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Animation */
+    animation: rotate 2s linear infinite;
+}
+
+/* Keyframes Animation */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
